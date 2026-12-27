@@ -1,4 +1,4 @@
-# Marklate — a private, code-safe translator for website & store content
+# Marklate - a private, code-safe translator for website & store content
 
 A simple, side-by-side translator built for people who localise **WordPress** and **PrestaShop**
 sites and are tired of Google Translate mangling their HTML and shortcodes.
